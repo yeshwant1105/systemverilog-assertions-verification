@@ -163,8 +163,7 @@ The incorrect assertion was then removed and the original verified formal model 
 ## Waveform
 
 The SVA simulation waveform is included in:
-
-    images/sva-verification-waveform.png
+![SVA simulation waveform](images/sva-verification-waveform.png)
 
 The waveform demonstrates clock, reset, FIFO controls, occupancy, and status behavior during verification.
 
